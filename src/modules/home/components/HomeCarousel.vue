@@ -7,17 +7,18 @@
   >
     <CarouselContent>
       <CarouselItem v-for="book in store.carouselBooks" :key="book.book_title">
-        <div class="p-3">
-          <Card class="py-0">
-            <CardContent class="flex items-center justify-center p-6">
+        <div class="m-5">
+          <Card class="py-5">
+            <!-- <CardContent class="flex items-center justify-center p-6"> -->
+            <CardContent>
               <HomeBookCarousel :book="book" />
             </CardContent>
           </Card>
         </div>
       </CarouselItem>
     </CarouselContent>
-    <!-- <CarouselPrevious /> -->
-    <!-- <CarouselNext /> -->
+    <CarouselPrevious />
+    <CarouselNext />
   </Carousel>
 </template>
 
@@ -28,8 +29,8 @@ import {
   Carousel,
   CarouselContent,
   CarouselItem,
-  // CarouselNext,
-  // CarouselPrevious,
+  CarouselNext,
+  CarouselPrevious,
 } from "@/components/ui/carousel";
 import HomeBookCarousel from "./HomeBookCarousel.vue";
 import { useHomeStore } from "../store/home.store.ts";
